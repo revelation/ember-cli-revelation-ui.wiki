@@ -6,4 +6,4 @@ http://www.devthought.com/2012/02/17/npm-tricks/
 
 **Show hidden folders in the finder**
 
-           defaults write com.apple.finder AppleShowAllFiles YES
+    defaults write com.apple.finder AppleShowAllFiles YES
