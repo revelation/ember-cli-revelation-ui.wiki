@@ -1,7 +1,5 @@
 # Resources
 
-***
-
 ### ember-cli-sass 
 Configuration options for modifying sass compilation settings
 - https://github.com/aexmachina/ember-cli-sass
