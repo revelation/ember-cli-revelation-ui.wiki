@@ -1,7 +1,6 @@
-##Developement Tricks
+# Resources
 
-**Managing Dependencies**
-http://www.ember-cli.com/managing-dependencies/
+***
 
 ### ember-cli-sass 
 Configuration options for modifying sass compilation settings
