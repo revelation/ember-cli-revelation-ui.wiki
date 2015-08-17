@@ -3,7 +3,8 @@
 **Managing Dependencies**
 http://www.ember-cli.com/managing-dependencies/
 
-
+### ember-cli-sass configuration options for modifying input/output paths plus configs for dummy site
+- https://github.com/aexmachina/ember-cli-sass
 
 ### Developing npm addons locally
 
