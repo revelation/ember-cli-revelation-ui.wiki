@@ -5,7 +5,8 @@ http://www.ember-cli.com/managing-dependencies/
 
 
 
-**Developing npm addons locally**
+### Developing npm addons locally
+
 You can link to an addon locally and all changes will immediately be available in any project folder that is linked:
 - run `npm link` from addon root folder
 - run `npm link <addon-name>` in consuming project's root folder
