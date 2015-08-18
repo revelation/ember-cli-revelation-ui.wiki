@@ -9,7 +9,7 @@ Docs on how asset compilation goes down in ember-cli
 - http://www.ember-cli.com/asset-compilation/
 
 ### Managing Dependencies
-http://www.ember-cli.com/managing-dependencies/
+- http://www.ember-cli.com/managing-dependencies/
 
 ### Importing fonts in via index.js in addon
 Example happened upon, for future use
