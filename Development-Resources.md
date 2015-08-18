@@ -1,5 +1,9 @@
 # Resources
 
+### For google fonts
+Injecting stuff from addon using the content-for hook
+- https://howtoember.wordpress.com/2015/06/06/ember-cli-addons-content-for-hooks/
+
 ### ember-cli-sass 
 Configuration options for modifying sass compilation settings
 - https://github.com/aexmachina/ember-cli-sass
