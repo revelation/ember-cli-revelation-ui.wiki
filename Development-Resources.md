@@ -11,6 +11,10 @@ Docs on how asset compilation goes down in ember-cli
 ### Managing Dependencies
 http://www.ember-cli.com/managing-dependencies/
 
+### Importing fonts in via index.js in addon
+Example happened upon, for future use
+https://github.com/lifegadget/ember-cli-bootstrap-sassy/blob/master/index.js
+
 ### Linking npm addons locally
 You can link to an addon locally and all changes will immediately be available in any project folder that is linked:
 - run `npm link` from addon root folder
