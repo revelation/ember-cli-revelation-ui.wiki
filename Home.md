@@ -5,7 +5,7 @@ Welcome to the ember-cli-revelation-ui wiki!
 
 ## Documentation Guide
 
-style: [string]
+`style: [string]
 Args
 'default', 'primary', success', 'danger', 'warning', 'info', 'link'
 Description
@@ -25,4 +25,4 @@ Creates button with 100% width ie block
 defaults to false
 
 
-action: action
+action: action`
