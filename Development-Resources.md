@@ -1,5 +1,8 @@
 # Resources
 
+### Gotchas
+Make sure to move `"ember-cli-htmlbars": "0.7.9"` to `dependencies` not `devDependencies`
+
 ### For google fonts
 Injecting stuff from addon using the content-for hook
 - https://howtoember.wordpress.com/2015/06/06/ember-cli-addons-content-for-hooks/
