@@ -24,7 +24,9 @@ You can link to an addon locally and all changes will immediately be available i
 - run `npm link` from addon root folder
 - run `npm link <addon-name>` in consuming project's root folder
 http://www.devthought.com/2012/02/17/npm-tricks/
-**This may be the issue**
+
+*This may be the issue*
+
 - http://justjs.com/posts/npm-link-developing-your-own-npm-modules-without-tears
 
 ### Show hidden folders in the finder
