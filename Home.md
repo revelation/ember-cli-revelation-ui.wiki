@@ -9,7 +9,7 @@ Welcome to the ember-cli-revelation-ui wiki!
 ```
 Accepts Blocks ie: contains a {{yield}}
 ```
-## Properties
+### Properties
 ```
 style: [string]
 Args
@@ -29,7 +29,8 @@ block: [boolean]
 Description
 Creates button with 100% width ie block
 defaults to false
-
-
-action: action
+```
+## Actions
+```
+action: action(params)
 ```
