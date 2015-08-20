@@ -6,6 +6,7 @@ Welcome to the ember-cli-revelation-ui wiki!
 ## Documentation Guide
 
 ```
+Accepts Blocks ie: contains a {{yield}}
 style: [string]
 Args
 'default', 'primary', success', 'danger', 'warning', 'info', 'link'
