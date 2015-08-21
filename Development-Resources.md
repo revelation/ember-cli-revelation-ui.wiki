@@ -2,6 +2,8 @@
 
 ### Gotchas
 Make sure to move `"ember-cli-htmlbars": "0.7.9"` to `dependencies` not `devDependencies`
+Need to update qunit to run tests
+
 
 ### For google fonts
 Injecting stuff from addon using the content-for hook
