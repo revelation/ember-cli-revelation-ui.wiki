@@ -1,10 +1,10 @@
-Clone addon repo
-cd into addon directory 
-run `npm link`
+- Clone addon repo
+- Cd into addon directory 
+- Run `npm link`
 
-Navigate to project directory
-run `npm link ember-cli-revelation-ui`
+- Navigate to project directory
+- Run `npm link ember-cli-revelation-ui`
 
-Open `package.json`
-add `"ember-cli-revelation-ui": "*",` to `devDependencies`
-run `ember g ember-cli-revelation-ui` to manually init blueprint
+- Open `package.json`
+- Add `"ember-cli-revelation-ui": "*",` to `devDependencies`
+- Run `ember g ember-cli-revelation-ui` to manually init blueprint
