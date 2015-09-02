@@ -3,34 +3,13 @@ Welcome to the ember-cli-revelation-ui wiki!
 - [[Development Resources]]
 - [[Maintaining Multiple Versions of Ember]]
 
-## Documentation Guide
-
-## Options
-```
-Accepts Blocks ie: contains a {{yield}}
-```
-### Properties
-```
-style: [string]
-Args
-'default', 'primary', success', 'danger', 'warning', 'info', 'link'
-Description
-Add to determine color styling of button `style='success'`
-Required
-
-size: [string]
-Args
-'lg', 'sm', 'xs'
-Description
-Determins size of button size='lg'
-defaults to none
-
-block: [boolean]
-Description
-Creates button with 100% width ie block
-defaults to false
-```
-## Actions
-```
-action: action(params)
-```
+# Dev Installation
+- Clone addon repo
+- Cd into addon directory 
+- Run `npm link`
+- Navigate to project directory
+- Run `npm link ember-cli-revelation-ui`
+- Open `package.json`
+- Add `"ember-cli-revelation-ui": "*",` to `devDependencies`
+- Run `ember g ember-cli-revelation-ui` to manually init blueprint
+- include in top consuming app's `app/styles/app.sass` the import ref `@import ../../node_modules/ember-cli-revelation-ui/addon/styles/rui-base` (you will have to create file if none exists).
