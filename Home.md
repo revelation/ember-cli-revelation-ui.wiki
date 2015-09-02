@@ -8,6 +8,7 @@
 - Run `npm link ember-cli-revelation-ui`
 - Open `package.json` in project
 - Add `"ember-cli-revelation-ui": "*",` to `devDependencies`
+- (May have to run `bower install` after)
 - Run `ember g ember-cli-revelation-ui` to manually init blueprint
 - Include in the top of consuming app's `app/styles/app.sass`file the import ref `@import ../../node_modules/ember-cli-revelation-ui/addon/styles/rui-base` (you will have to create file if none exists).
 
