@@ -1,7 +1,4 @@
-Welcome to the ember-cli-revelation-ui wiki!
-
-- [[Development Resources]]
-- [[Maintaining Multiple Versions of Ember]]
+# Revelation UI
 
 ### Dev Installation
 - Clone addon repo
