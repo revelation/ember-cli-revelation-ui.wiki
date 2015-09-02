@@ -1,7 +1,7 @@
 # Revelation UI
 
 ### Dev Installation
-- Clone addon repo
+- Clone addon repo `git clone git@github.com:revelation/ember-cli-revelation-ui.git`
 - Cd into addon directory 
 - Run `npm link`
 - Navigate to project directory
