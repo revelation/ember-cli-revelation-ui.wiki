@@ -10,7 +10,7 @@
 - Add `"ember-cli-revelation-ui": "*",` to `devDependencies`
 - (May have to run `bower install` after)
 - Run `ember g ember-cli-revelation-ui` to manually init blueprint
-- Include in the top of consuming app's `app/styles/app.sass`file the import ref `@import ../../node_modules/ember-cli-revelation-ui/app/styles/rui-base` (you will have to create file if none exists).
+- Include in the top of consuming app's `app/styles/app.sass`file the import ref `@import ../../node_modules/ember-cli-revelation-ui/app/styles/rui-base` (you will have to rename `app.css` or create the file if it doesn't exist).
 
 ### Dev Troubleshooting
 * if you run into issues when pulling addon updates you may occassionally have to relink your project directory (step #5 above) esp. when deleting `bower_componets` dir.
