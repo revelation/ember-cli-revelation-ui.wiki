@@ -15,4 +15,7 @@
 ### Dev Troubleshooting
 * if you run into issues when pulling addon updates you may occassionally have to relink your project directory (step #5 above) esp. when deleting `bower_componets` dir.
 * if you run into further issues try running from project directory:
-`rm -rf bower_components dist && bower cache clean && bower install` then `ember g ember-cli-revelation-ui`
+* `rm -rf dist`
+* `rm -rf bower_components && bower cache clean && bower install`
+* `rm -rf node_modules && npm cache clean && npm install`
+* `ember g ember-cli-revelation-ui`
