@@ -2,7 +2,8 @@
 
 ### Dev Installation
 - Clone addon repo `git clone git@github.com:revelation/ember-cli-revelation-ui.git`
-- Cd into addon directory 
+- Cd into addon directory
+- Run `bower install && npm install` 
 - Run `npm link`
 - Navigate to project directory
 - Run `npm link ember-cli-revelation-ui`
